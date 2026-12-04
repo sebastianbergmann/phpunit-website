@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7180e95bc0044ec2687fb4660012020f",
+    "content-hash": "1f0abfb5640bcda27b6a809cd81d8bfc",
     "packages": [],
     "packages-dev": [
         {
@@ -631,16 +631,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "13.5.0",
+            "version": "13.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771"
+                "reference": "ede8276846c273958e0ba99365099573ddaa8a39"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/cb9a141f02a3c8067286cae219f4514a2ddfd771",
-                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ede8276846c273958e0ba99365099573ddaa8a39",
+                "reference": "ede8276846c273958e0ba99365099573ddaa8a39",
                 "shasum": ""
             },
             "require": {
@@ -712,7 +712,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.0"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.1"
             },
             "funding": [
                 {
@@ -720,8 +720,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-04T04:21:11+00:00",
-            "published-time": "2026-12-04T04:27:48+00:00"
+            "time": "2026-12-04T09:37:08+00:00",
+            "published-time": "2026-12-04T09:38:22+00:00"
         },
         {
             "name": "sebastian/cli-parser",
