@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://phpunit.de/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/announcements/</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/announcements/end-of-life-for-pear-installation-method.html</loc>
@@ -54,7 +54,7 @@
     </url>
     <url>
         <loc>https://phpunit.de/backward-compatibility.html</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/code-sprints/</loc>
@@ -102,11 +102,11 @@
     </url>
     <url>
         <loc>https://phpunit.de/documentation.html</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/getting-started.html</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/impressum.html</loc>
@@ -122,7 +122,7 @@
     </url>
     <url>
         <loc>https://phpunit.de/supported-versions.html</loc>
-        <lastmod>2026-11-25</lastmod>
+        <lastmod>2026-12-04</lastmod>
     </url>
     <url>
         <loc>https://phpunit.de/verify.html</loc>

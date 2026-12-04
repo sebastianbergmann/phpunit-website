@@ -61,7 +61,7 @@ return [
                 ['version' => '13.2', 'released' => '2026-06-05'],
                 ['version' => '13.3', 'released' => '2026-08-07'],
                 ['version' => '13.4', 'released' => '2026-10-02'],
-                ['version' => '13.5', 'released' => '2026-12-04', 'milestone' => 74],
+                ['version' => '13.5', 'released' => '2026-12-04'],
             ],
             'endOfLife'    => null,
             'deprecations' => true,
@@ -247,6 +247,11 @@ return [
      */
     'articles' => [
         [
+            'date'  => '2026-12-04',
+            'title' => 'What is new in PHPUnit 13.5?',
+            'url'   => 'https://phpunit.expert/articles/checkable-and-reproducible-what-is-new-in-phpunit-135.html?ref=phpunit.de',
+        ],
+        [
             'date'  => '2026-11-04',
             'title' => 'What is new in PHPUnit 13.4?',
             'url'   => 'https://phpunit.expert/articles/order-and-focus-what-is-new-in-phpunit-134.html?ref=phpunit.de',
@@ -255,11 +260,6 @@ return [
             'date'  => '2026-10-27',
             'title' => 'Upgrading PHPUnit should be boring',
             'url'   => 'https://phpunit.expert/articles/upgrading-phpunit-should-be-boring.html?ref=phpunit.de',
-        ],
-        [
-            'date'  => '2026-09-09',
-            'title' => 'What is new in PHPUnit 13.3?',
-            'url'   => 'https://phpunit.expert/articles/repetition-and-insight-what-is-new-in-phpunit-133.html?ref=phpunit.de',
         ],
     ],
 
