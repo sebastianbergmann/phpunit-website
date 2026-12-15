@@ -171,7 +171,7 @@ final class BuildTest extends TestCase
         $this->assertStringContainsString('<th scope="row">PHPUnit 3</th>', $html);
         $this->assertMatchesRegularExpression('~<tr class="is-security">\s+<th scope="row"><a href="/announcements/phpunit-2.html">PHPUnit 2</a></th>\s+<td><span class="badge badge--warn">Life Support</span></td>\s+<td>2.10</td>~', $html);
         $this->assertStringNotContainsString('is planned for', $html);
-        $this->assertStringContainsString("</label>\n\n            <h2 id=\"bugfix-support\">", $html);
+        $this->assertStringContainsString("</label>\n\n            <h2 id=\"support-policy\">", $html);
     }
 
     public function testDocumentationIsLinkedForSupportedAndNamedForUnsupportedVersions(): void

@@ -5,14 +5,14 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
         <title>Supported Versions of PHPUnit</title>
-        <meta name="description" content="Details about Bugfix Support and Life Support for PHPUnit versions.">
+        <meta name="description" content="Which versions of PHPUnit receive Bugfix Support or Life Support, and which platforms and installation methods are supported.">
         <link rel="canonical" href="https://phpunit.de/supported-versions.html">
 
         <meta property="og:site_name" content="PHPUnit">
         <meta property="og:locale" content="en_US">
         <meta property="og:type" content="website">
         <meta property="og:title" content="Supported Versions of PHPUnit">
-        <meta property="og:description" content="Details about Bugfix Support and Life Support for PHPUnit versions.">
+        <meta property="og:description" content="Which versions of PHPUnit receive Bugfix Support or Life Support, and which platforms and installation methods are supported.">
         <meta property="og:url" content="https://phpunit.de/supported-versions.html">
         <meta property="og:image" content="https://phpunit.de/img/phpunit-og.jpg">
         <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Supported Versions of PHPUnit">
-        <meta name="twitter:description" content="Details about Bugfix Support and Life Support for PHPUnit versions.">
+        <meta name="twitter:description" content="Which versions of PHPUnit receive Bugfix Support or Life Support, and which platforms and installation methods are supported.">
         <meta name="twitter:image" content="https://phpunit.de/img/phpunit-og.jpg">
         <meta name="fediverse:creator" content="@phpunit@phpc.social">
 
@@ -110,6 +110,10 @@
         <main id="main" class="wrap">
             <h1>Supported Versions</h1>
 
+            <p class="lead">
+                Each major version of PHPUnit receives Bugfix Support first and Life Support after that, until it reaches its End of Life. The <a href="#support-policy">support policy</a> explains what this means. The <a href="#requirements">requirements</a> apply to every supported version.
+            </p>
+
             <input type="checkbox" id="show-older-versions" class="table-toggle">
 
             <div class="table-scroll">
@@ -143,21 +147,44 @@
             </label>
 {{nextMajorVersion}}
 
-            <h2 id="bugfix-support">Bugfix Support</h2>
+            <h2 id="support-policy">Support Policy</h2>
             <p>
-                <strong>Bugfix Support</strong> means that bugs will be fixed for a version of PHPUnit. Bugfix Support for major version <code>X</code> ends two years after its initial release (when major version <code>(X+2)</code> is released). Bugfix Support for minor version <code>X.Y</code> ends when minor version <code>X.(Y+1)</code> is released.
-            </p>
-            <p>
-                The table above therefore names one minor version for each major version: this is the only one that changes are still made for. New major and minor versions are released according to a fixed <a href="/backward-compatibility.html#release-schedule">release schedule</a>.
+                Changes are only made for the newest minor version of a supported major version. This is the one that the table above names. New major and minor versions are released according to a fixed <a href="/backward-compatibility.html#release-schedule">release schedule</a>.
             </p>
 
-            <h2 id="life-support">Life Support</h2>
+            <h3 id="bugfix-support">Bugfix Support</h3>
+            <p>
+                <strong>Bugfix Support</strong> means that bugs will be fixed for a version of PHPUnit.
+            </p>
+            <p>
+                Bugfix Support for major version <code>X</code> ends when major version <code>(X+2)</code> is released. With one new major version each year, this is usually two years after the initial release of <code>X</code>. Bugfix Support for minor version <code>X.Y</code> ends when minor version <code>X.(Y+1)</code> is released.
+            </p>
+
+            <h3 id="life-support">Life Support</h3>
             <p>When Bugfix Support ends for a major version, Life Support for this major version begins.</p>
             <p>
                 <strong>Life Support</strong> means that changes will be made for an otherwise unsupported version of PHPUnit to be compatible with new versions of PHP. Life Support ends when an old version of PHPUnit cannot be made compatible with a new version of PHP without breaking <a href="/backward-compatibility.html">backward compatibility</a>.
             </p>
 
-            <h2 id="php-compatibility">PHP Compatibility</h2>
+            <h3 id="end-of-life">End of Life</h3>
+            <p>
+                When Life Support for a major version ends, this major version has reached its <strong>End of Life</strong>. No further changes will be made for it. Please <a href="#upgrading">upgrade</a> to a supported version.
+            </p>
+
+            <h3 id="older-versions">History</h3>
+            <p>
+                Bugfix Support has worked this way since <span class="nowrap">PHPUnit 4</span>. Life Support was introduced in 2020, and <span class="nowrap">PHPUnit 8</span> is the oldest major version that has received it. <span class="nowrap">PHPUnit 4</span> to <span class="nowrap">PHPUnit 7</span> reached their End of Life on the day their Bugfix Support ended.
+            </p>
+            <p>
+                For <span class="nowrap">PHPUnit 1</span>, <span class="nowrap">PHPUnit 2</span>, and <span class="nowrap">PHPUnit 3</span>, the dates shown above are those of their respective last releases. Note that <span class="nowrap">PHPUnit 1</span> (for <span class="nowrap">PHP 4</span>) and <span class="nowrap">PHPUnit 2</span> (for <span class="nowrap">PHP 5</span>) were developed in parallel and are not successive major versions.
+            </p>
+
+            <h2 id="requirements">Requirements for Support</h2>
+            <p>
+                The following applies to every version of PHPUnit that receives Bugfix Support or Life Support.
+            </p>
+
+            <h3 id="php-compatibility">PHP Compatibility</h3>
             <p>
                 A version of PHPUnit that is compatible with a newer version of PHP runs on that version of PHP. It does not support the language features that were introduced after the version of PHP that it requires.
             </p>
@@ -165,7 +192,7 @@
                 For example, <span class="nowrap">PHPUnit 8.5</span> requires <span class="nowrap">PHP 7.2</span> and runs on <span class="nowrap">PHP 8</span>, where it works for PHP code that is compatible with <span class="nowrap">PHP 7.2</span>. Its test double code generator does not support union types, however, which were introduced in <span class="nowrap">PHP 8</span>.
             </p>
 
-            <h2 id="supported-platforms">Supported Platforms</h2>
+            <h3 id="supported-platforms">Supported Platforms</h3>
             <p>
                 PHPUnit is supported on Linux, macOS, and Windows. It is developed on Linux and macOS, and its test suite is run on Linux and Windows in continuous integration. Functionality that depends on a PHP extension that is not available on a platform, such as <code>pcntl</code> on Windows, cannot be used there.
             </p>
@@ -176,17 +203,12 @@
                 PHPUnit requires a <span class="nowrap">64-bit</span> build of PHP. <span class="nowrap">32-bit</span> builds are not supported: some functionality is known not to work, and bugs that only occur there will not be fixed.
             </p>
 
-            <h2 id="supported-installation-methods">Supported Installation Methods</h2>
+            <h3 id="supported-installation-methods">Supported Installation Methods</h3>
             <p>
                 PHPUnit is supported when it is installed separately for each project, either as a PHP Archive (PHAR) from <a href="https://phar.phpunit.de/" target="_blank" rel="noopener">phar.phpunit.de</a> or using <a href="https://getcomposer.org/" target="_blank" rel="noopener">Composer</a>.
             </p>
             <p>
                 Global installations are not supported. This includes packages provided by an operating system's package manager, which may combine PHPUnit with versions of its dependencies it has not been tested with. Before you report a bug, please reproduce it with a project-local installation.
-            </p>
-
-            <h2 id="older-versions">Older Versions</h2>
-            <p>
-                This support policy has been in effect since <span class="nowrap">PHPUnit 4</span>. For <span class="nowrap">PHPUnit 1</span>, <span class="nowrap">PHPUnit 2</span>, and <span class="nowrap">PHPUnit 3</span>, the dates shown above are those of their respective last releases. Note that <span class="nowrap">PHPUnit 1</span> (for <span class="nowrap">PHP 4</span>) and <span class="nowrap">PHPUnit 2</span> (for <span class="nowrap">PHP 5</span>) were developed in parallel and are not successive major versions.
             </p>
 
             <h2 id="upgrading">Upgrading</h2>
