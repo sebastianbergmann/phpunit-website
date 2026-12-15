@@ -303,6 +303,25 @@
                 For example, <span class="nowrap">PHPUnit 8.5</span> requires <span class="nowrap">PHP 7.2</span> and runs on <span class="nowrap">PHP 8</span>, where it works for PHP code that is compatible with <span class="nowrap">PHP 7.2</span>. Its test double code generator does not support union types, however, which were introduced in <span class="nowrap">PHP 8</span>.
             </p>
 
+            <h2 id="supported-platforms">Supported Platforms</h2>
+            <p>
+                PHPUnit is supported on Linux, macOS, and Windows. It is developed on Linux and macOS, and its test suite is run on Linux and Windows in continuous integration. Functionality that depends on a PHP extension that is not available on a platform, such as <code>pcntl</code> on Windows, cannot be used there.
+            </p>
+            <p>
+                PHPUnit is expected to work on other UNIX variants such as FreeBSD and OpenBSD, but it is not tested there. Bug reports that are specific to these platforms are welcome.
+            </p>
+            <p>
+                PHPUnit requires a <span class="nowrap">64-bit</span> build of PHP. <span class="nowrap">32-bit</span> builds are not supported: some functionality is known not to work, and bugs that only occur there will not be fixed.
+            </p>
+
+            <h2 id="supported-installation-methods">Supported Installation Methods</h2>
+            <p>
+                PHPUnit is supported when it is installed separately for each project, either as a PHP Archive (PHAR) from <a href="https://phar.phpunit.de/" target="_blank" rel="noopener">phar.phpunit.de</a> or using <a href="https://getcomposer.org/" target="_blank" rel="noopener">Composer</a>.
+            </p>
+            <p>
+                Global installations are not supported. This includes packages provided by an operating system's package manager, which may combine PHPUnit with versions of its dependencies it has not been tested with. Before you report a bug, please reproduce it with a project-local installation.
+            </p>
+
             <h2 id="older-versions">Older Versions</h2>
             <p>
                 This support policy has been in effect since <span class="nowrap">PHPUnit 4</span>. For <span class="nowrap">PHPUnit 1</span>, <span class="nowrap">PHPUnit 2</span>, and <span class="nowrap">PHPUnit 3</span>, the dates shown above are those of their respective last releases. Note that <span class="nowrap">PHPUnit 1</span> (for <span class="nowrap">PHP 4</span>) and <span class="nowrap">PHPUnit 2</span> (for <span class="nowrap">PHP 5</span>) were developed in parallel and are not successive major versions.
