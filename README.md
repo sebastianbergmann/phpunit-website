@@ -14,10 +14,10 @@ I run it manually, review the changes it made in `public/`, commit them, and the
 ./bin/build.php
 git diff public/
 git commit
-./deploy.sh
+./bin/deploy.sh
 ```
 
-`deploy.sh` refuses to run when the checkout has uncommitted changes, untracked files, or ignored files in `public/`. It pushes the current branch, creates and pushes a signed tag that records which commit is on the web server, and then uses rsync over SSH to make `public/` on the web server identical to `public/` in the checkout. Files that exist on the web server but not in the checkout are deleted there.
+`bin/deploy.sh` refuses to run when the checkout has uncommitted changes, untracked files, or ignored files in `public/`. It pushes the current branch, creates and pushes a signed tag that records which commit is on the web server, and then uses rsync over SSH to make `public/` on the web server identical to `public/` in the checkout. Files that exist on the web server but not in the checkout are deleted there.
 
 This matters because the generator is date-aware (see [What is derived](#what-is-derived)). A version that is configured with a release date in the future does not appear as released on the website on that day by itself. It appears when the build is run on or after that day and the result is pushed.
 
@@ -124,7 +124,7 @@ From the next build on, the homepage says that PHPUnit 13.5 will be the next min
 **On the day of the release**, after the release is done:
 
 1. Make sure that what the pages will link to exists: the release `13.5.0` on GitHub, the documentation at `https://docs.phpunit.de/en/13.5/`, and `DEPRECATIONS.md` on the `13.5` branch
-2. Run `./bin/build.php`, review `git diff public/`, commit, and run `./deploy.sh`
+2. Run `./bin/build.php`, review `git diff public/`, commit, and run `./bin/deploy.sh`
 
 The build adds the release to the index of the announcements. It replaces 13.4 with 13.5 in the table of supported versions, in the link to the documentation, in the link to `DEPRECATIONS.md`, and in the tutorial. The sentence about the next minor version disappears from the homepage.
 
@@ -160,7 +160,7 @@ From the next build on, the homepage says that PHPUnit 14 will be the next major
 
 1. Make sure that the announcement is written (see above). Without `templates/announcements/content/phpunit-14.html`, there is no page for the announcement: the homepage and the table of supported versions name PHPUnit 14 without a link, and neither the homepage nor the index of the announcements lists its release
 2. Make sure that what the pages will link to exists: `https://phar.phpunit.de/phpunit-14.phar`, the documentation at `https://docs.phpunit.de/en/14.0/`, and `DEPRECATIONS.md` on the `14.0` branch
-3. Run `./bin/build.php`, review `git diff public/`, commit, and run `./deploy.sh`
+3. Run `./bin/build.php`, review `git diff public/`, commit, and run `./bin/deploy.sh`
 
 The build renders the page of the announcement and makes PHPUnit 14 the current major version: on the homepage, including its structured data, in the tutorial, and as the example of the page about verifying releases. It adds PHPUnit 14 to the table of supported versions, to the documentation, to the lists of deprecations, and to the index of the announcements. PHPUnit 12 moves from Bugfix Support to Life Support.
 
