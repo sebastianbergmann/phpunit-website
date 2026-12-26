@@ -2,24 +2,24 @@
 Hash: SHA512
 
 Contact: mailto:sebastian@phpunit.de
-Expires: 2026-12-31T22:59:00.000Z
+Expires: 2027-12-31T22:59:00.000Z
 Encryption: https://sebastian-bergmann.de/gpg.asc
 Preferred-Languages: en, de
 Canonical: https://phpunit.de/.well-known/security.txt
 Policy: https://github.com/sebastianbergmann/phpunit-website/blob/main/SECURITY.md
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEE2EBtDYKUd0cpN3gxSqOUCGNywgoFAmlUuXgACgkQSqOUCGNy
-wgoD4Q/+K+YcgOiPEzmkazCBCeyQo6YcGLLb1PflZoiYfiSxM2kXArK/1IGBiP8q
-8yZAb1pJ1eNgRLKkS03Ne3FnVdD7OMVryjcVc5ngDVcn8h5uovhtWMvzTJ3Gzx1I
-dRKpicQGV/BbJgDlHgoj2Bd+nIlmtzYp4lSur+0rE/OB/CPcy6qyM4aUCYGvL40+
-9XourV/POZK+b8wTKr5WikJoS2nzU3EhdRgER+cpdMlbPSamAOCU4bZZykfvq9qb
-TrPsINnRVgjqeU/aMwvS0wRXwyCz7oJy67c9OL7fzfE8rs8uq7ra1R5JlR3L1Y6T
-vvQJXGZKwbbnh7yG5Q5U3rr1be98Ng1+NYj6XO/mLH5RWxoWaRLUzMMWl3kOUZcz
-1eEHokphqJXKlbrBl0GKiideXycmanutGN2isszygmkGJhwK2wXk51l6DJTZG0yS
-bVNuUWgDV4+eSMor7gYjvsJTo275vJt9FwG/5L4YqMKGgfShsfotVhhUJZ90Wl1w
-OG99yoQbvevBozXHkEzwwHI/a2L7m1CI2eaBCDCdElRyIBg2kfBANtot23LMyNNi
-SHMum51DDBamk6bfw6Cs/IkA3JGAdy2dWrZEMeUUXvl3swGUUTCzKUikzY/IAj7j
-L26ny+UJAADP6XQL3CH51Iq1fOmYeW3qMdrixaZhQ4c+5m8o6kg=
-=RpfT
+iQIzBAEBCgAdFiEE2EBtDYKUd0cpN3gxSqOUCGNywgoFAmsvXegACgkQSqOUCGNy
+wgqAwxAAown8/EkUwQxLtEobxWLeozz552PU0ehovuCotY2kY7FMsUaIMgksFXaY
+njTmmwOVC2bIcjSnhF/0YHRyPc8oOi54EHzkeUJ2K9O6WZQ6ihXebmD8FYuQYCUh
+EB8k5xyVuXeb++ZEyYCBp4a/jxSpck2ufdKjwGVipo8By/KL9gyKGqr0pUjquQzw
+4nMtUOu1DyOFb355bDvuAbsCMSVo29L5G2Pt0eN5K/3x3QDTT54u2HHw2f4+L5DM
+SLfIkEjRAKAOXJxasNh4TGUyaAYwKqX3s862WRo0Zsa63xjWrRfDAUK7bo6nxsS3
+bNU2RtIA8ixEIhTc+CHHYKc+nFbxfdGmBaGug4aFjTMQ+3WdFOJFR/FeKVE1sHFr
+abbgVfnRmW3XoROpg9dIcfokF96wH1Hsd2C+8hm4rEGoo4pN8zG/BjjNX8UlNQw0
+SpRcTEMTMha1JXiyjarhRn6IL8bUkX2VtxOtPFQiBocBUk4PxPxNC+/9WuK71ptS
+PmUJJCNZuVGUgKn3DI8dzixNKZje4EbnKfhqpg1oG8LX+KuRW9UzqeHGQegpF9Aj
+zgYNnaYIFzyPeue4u+drZf0A1bv7LdJBylDdJr2dM5SDN8/lQTvShVI/2JPaWZ4m
+cLp85WCvH5kau+r4LTJXqlUZ8pN/Ka8Doo+1Eyx/Vd+GmbDChCw=
+=aqA+
 -----END PGP SIGNATURE-----
