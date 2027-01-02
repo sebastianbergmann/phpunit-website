@@ -11,9 +11,12 @@ class ComposerStaticInitdca1d9bc6875a500c3e750fa72a300eb
     );
 
     public static $prefixLengthsPsr4 = array (
+        'S' =>
+        array (
+            'SebastianBergmann\\PHPStanRules\\' => 31,
+        ),
         'P' =>
         array (
-            'PHPStan\\ExtensionInstaller\\' => 27,
             'PHPStan\\' => 8,
         ),
         'E' =>
@@ -24,9 +27,9 @@ class ComposerStaticInitdca1d9bc6875a500c3e750fa72a300eb
     );
 
     public static $prefixDirsPsr4 = array (
-        'PHPStan\\ExtensionInstaller\\' =>
+        'SebastianBergmann\\PHPStanRules\\' =>
         array (
-            0 => __DIR__ . '/..' . '/phpstan/extension-installer/src',
+            0 => __DIR__ . '/..' . '/sebastian/phpstan-rules/src',
         ),
         'PHPStan\\' =>
         array (
