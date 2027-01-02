@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -139,7 +139,7 @@ final class NoConstructorParameterWithDefaultValueRule implements
             $parameterName = $variable->name;
 
             $message = \sprintf(
-                'Constructor in %s has parameter $%s with default value.',
+                'Constructor of %s has parameter $%s with default value.',
                 $className,
                 $parameterName,
             );
@@ -153,6 +153,6 @@ final class NoConstructorParameterWithDefaultValueRule implements
 
     private static function hasDefaultValue(Node\Param $parameter): bool
     {
-        return null !== $parameter->default;
+        return $parameter->default instanceof Node\Expr;
     }
 }

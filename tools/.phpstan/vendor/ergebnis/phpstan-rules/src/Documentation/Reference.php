@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -33,7 +33,7 @@ final class Reference
     {
         try {
             $version = Version\Version::fromString($prettyVersion);
-        } catch (Version\Exception\InvalidVersion $exception) {
+        } catch (Version\Exception\InvalidVersion $invalidVersion) {
             return new self('main');
         }
 

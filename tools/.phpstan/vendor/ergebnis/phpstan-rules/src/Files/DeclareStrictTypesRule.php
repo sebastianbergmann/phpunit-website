@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -79,7 +79,7 @@ final class DeclareStrictTypesRule implements
         if (
             $firstNode instanceof Node\Stmt\InlineHTML
             && 2 === $firstNode->getEndLine()
-            && 0 === \mb_strpos($firstNode->value, '#!')
+            && 0 === \strpos($firstNode->value, '#!')
         ) {
             $firstNode = \array_shift($nodes);
         }
@@ -97,7 +97,7 @@ final class DeclareStrictTypesRule implements
         }
 
         return [
-            Rules\RuleErrorBuilder::message('File is missing a "declare(strict_types=1)" declaration.')
+            Rules\RuleErrorBuilder::message('File is missing a declare(strict_types=1) declaration.')
                 ->identifier(ErrorIdentifier::declareStrictTypes()->toString())
                 ->tip(Documentation\ErrorTip::for($this))
                 ->build(),

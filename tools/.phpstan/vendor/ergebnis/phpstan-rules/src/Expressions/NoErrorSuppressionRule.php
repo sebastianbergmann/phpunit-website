@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -74,7 +74,7 @@ final class NoErrorSuppressionRule implements
         Analyser\Scope $scope
     ): array {
         return [
-            Rules\RuleErrorBuilder::message('Error suppression via "@" should not be used.')
+            Rules\RuleErrorBuilder::message('Error control operator "@" should not be used.')
                 ->identifier(ErrorIdentifier::noErrorSuppression()->toString())
                 ->tip(Documentation\ErrorTip::for($this))
                 ->build(),
