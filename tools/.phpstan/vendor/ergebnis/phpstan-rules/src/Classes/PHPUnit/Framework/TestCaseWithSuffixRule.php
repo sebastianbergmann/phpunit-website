@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -19,6 +19,7 @@ use PhpParser\Node;
 use PHPStan\Analyser;
 use PHPStan\Reflection;
 use PHPStan\Rules;
+use PHPUnit\Framework;
 
 /**
  * @implements Rules\Rule<Node\Stmt\Class_>
@@ -31,7 +32,7 @@ final class TestCaseWithSuffixRule implements
      * @var list<class-string>
      */
     private static array $phpunitTestCaseClassNames = [
-        'PHPUnit\Framework\TestCase',
+        Framework\TestCase::class,
     ];
     private Reflection\ReflectionProvider $reflectionProvider;
     private Documentation\RuleDefinition $ruleDefinition;

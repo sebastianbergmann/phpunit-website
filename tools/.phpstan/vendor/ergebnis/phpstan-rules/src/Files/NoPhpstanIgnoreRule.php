@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2026 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -92,7 +92,7 @@ final class NoPhpstanIgnoreRule implements
                     $tag = $matches[0];
 
                     $message = \sprintf(
-                        'Errors reported by phpstan/phpstan should not be ignored via "%s", fix the error or use the baseline instead.',
+                        'Errors reported by phpstan/phpstan should not be ignored via %s.',
                         $tag,
                     );
 
